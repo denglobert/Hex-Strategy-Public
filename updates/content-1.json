@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "loot": {
+    "rarity": [
+      55,
+      30,
+      15
+    ],
+    "slots": {
+      "head": 20,
+      "armor": 20,
+      "boots": 20,
+      "ring": 20,
+      "weapon": 20
+    }
+  },
+  "items": {
+    "Schwert des Feldherrn": {
+      "effect": {},
+      "weapon": {
+        "d": 65,
+        "r": 1
+      },
+      "cooldown": 4
+    },
+    "Bogen der Windwipfel": {
+      "effect": {
+        "heroEvade": 0.1
+      },
+      "weapon": {
+        "d": 60,
+        "r": 2
+      },
+      "cooldown": 4
+    },
+    "Schild der Bastion": {
+      "effect": {
+        "heroGuard": 0.24
+      },
+      "weapon": {
+        "d": 52,
+        "r": 1
+      },
+      "cooldown": 4
+    },
+    "Stab des Lebens": {
+      "effect": {},
+      "weapon": {
+        "d": 57,
+        "r": 1
+      },
+      "cooldown": 4
+    },
+    "Bogen der Windjäger": {
+      "effect": {},
+      "weapon": {
+        "d": 60,
+        "r": 2
+      },
+      "cooldown": 4
+    },
+    "Klinge der Schatten": {
+      "effect": {},
+      "weapon": {
+        "d": 65,
+        "r": 1
+      },
+      "cooldown": 3
+    },
+    "Krone des Königs": {
+      "effect": {
+        "upkeep": 0.25,
+        "heroGuard": 0.3
+      }
+    },
+    "Amulett des Hains": {
+      "effect": {
+        "tame": 0.15,
+        "heroGuard": 0.3
+      }
+    },
+    "Helm des Lebens": {
+      "effect": {
+        "heal": 0.5,
+        "heroGuard": 0.3
+      }
+    },
+    "Amulett des Quellwassers": {
+      "effect": {
+        "heal": 0.5,
+        "heroGuard": 0.3
+      }
+    },
+    "Helm des Baumeisters": {
+      "effect": {
+        "build": 0.3,
+        "heroGuard": 0.3
+      }
+    },
+    "Amulett der Wurzeln": {
+      "effect": {
+        "mother": 1,
+        "heroGuard": 0.3
+      }
+    },
+    "Panzer der Legion": {
+      "effect": {
+        "damage": 0.25,
+        "heroGuard": 0.22
+      }
+    },
+    "Brosche der Eiche": {
+      "effect": {
+        "forestDamage": 0.35,
+        "heroGuard": 0.22
+      }
+    },
+    "Mantel des Grenzwächters": {
+      "effect": {
+        "guard": 0.2,
+        "heroGuard": 0.22
+      }
+    },
+    "Brosche des Waldes": {
+      "effect": {
+        "forestGuard": 0.25,
+        "heroGuard": 0.22
+      }
+    },
+    "Drachenschuppenpanzer": {
+      "effect": {
+        "protect": 0.15,
+        "heroGuard": 0.22
+      }
+    },
+    "Brosche des Drachen": {
+      "effect": {
+        "protect": 0.15,
+        "heroGuard": 0.22
+      }
+    },
+    "Stiefel des Feldherrn": {
+      "effect": {
+        "move": 1,
+        "heroGuard": 0.05,
+        "heroEvade": 0.1
+      }
+    },
+    "Schuhe des Windes": {
+      "effect": {
+        "move": 1,
+        "heroGuard": 0.05,
+        "heroEvade": 0.1
+      }
+    },
+    "Stiefel des Wegmeisters": {
+      "effect": {
+        "roadMove": 2,
+        "heroGuard": 0.05,
+        "heroEvade": 0.1
+      }
+    },
+    "Schuhe des Wurzelschritts": {
+      "effect": {
+        "forestMove": 2,
+        "heroGuard": 0.05,
+        "heroEvade": 0.1
+      }
+    },
+    "Ring der Erneuerung": {
+      "effect": {
+        "regen": 0.1,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring des Morgentaus": {
+      "effect": {
+        "regen": 0.1,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring des Falken": {
+      "effect": {
+        "sight": 2,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring der Eule": {
+      "effect": {
+        "sight": 2,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring des Monsterjägers": {
+      "effect": {
+        "hunt": 0.3,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring des Rudels": {
+      "effect": {
+        "beastDamage": 0.3,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring des Pioniers": {
+      "effect": {
+        "minBuild": 1,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring des Waldpioniers": {
+      "effect": {
+        "forestPlant": 1,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring der Schmiedekunst": {
+      "effect": {
+        "upgraded": 0.25,
+        "heroGuard": 0.05
+      }
+    },
+    "Ring Herz der Eiche": {
+      "effect": {
+        "beastHP": 0.2,
+        "heroGuard": 0.05
+      }
+    },
+    "Eisenhelm": {
+      "effect": {
+        "heroGuard": 0.1
+      }
+    },
+    "Eisenhelm · Ungewöhnlich": {
+      "effect": {
+        "heroGuard": 0.2
+      }
+    },
+    "Eisenhelm · Selten": {
+      "effect": {
+        "heroGuard": 0.35
+      }
+    },
+    "Amulett des Blätterwerks": {
+      "effect": {
+        "heroGuard": 0.1
+      }
+    },
+    "Amulett des Blätterwerks · Ungewöhnlich": {
+      "effect": {
+        "heroGuard": 0.2
+      }
+    },
+    "Amulett des Blätterwerks · Selten": {
+      "effect": {
+        "heroGuard": 0.35
+      }
+    },
+    "Kettenrüstung": {
+      "effect": {
+        "heroHP": 0.2,
+        "heroGuard": 0.08
+      }
+    },
+    "Kettenrüstung · Ungewöhnlich": {
+      "effect": {
+        "heroHP": 0.4,
+        "heroGuard": 0.12
+      }
+    },
+    "Kettenrüstung · Selten": {
+      "effect": {
+        "heroHP": 0.75,
+        "heroGuard": 0.18
+      }
+    },
+    "Brosche der Lebenskraft": {
+      "effect": {
+        "heroHP": 0.2,
+        "heroGuard": 0.08
+      }
+    },
+    "Brosche der Lebenskraft · Ungewöhnlich": {
+      "effect": {
+        "heroHP": 0.4,
+        "heroGuard": 0.12
+      }
+    },
+    "Brosche der Lebenskraft · Selten": {
+      "effect": {
+        "heroHP": 0.75,
+        "heroGuard": 0.18
+      }
+    },
+    "Wanderstiefel": {
+      "effect": {
+        "heroMove": 1,
+        "heroGuard": 0.02,
+        "heroEvade": 0.03
+      }
+    },
+    "Wanderstiefel · Ungewöhnlich": {
+      "effect": {
+        "heroMove": 2,
+        "heroGuard": 0.03,
+        "heroEvade": 0.05
+      }
+    },
+    "Wanderstiefel · Selten": {
+      "effect": {
+        "heroMove": 3,
+        "heroGuard": 0.04,
+        "heroEvade": 0.08
+      }
+    },
+    "Moosschuhe": {
+      "effect": {
+        "heroMove": 1,
+        "heroGuard": 0.02,
+        "heroEvade": 0.03
+      }
+    },
+    "Moosschuhe · Ungewöhnlich": {
+      "effect": {
+        "heroMove": 2,
+        "heroGuard": 0.03,
+        "heroEvade": 0.05
+      }
+    },
+    "Moosschuhe · Selten": {
+      "effect": {
+        "heroMove": 3,
+        "heroGuard": 0.04,
+        "heroEvade": 0.08
+      }
+    },
+    "Kupferring": {
+      "effect": {
+        "heroRegen": 0.05,
+        "heroGuard": 0.02
+      }
+    },
+    "Kupferring · Ungewöhnlich": {
+      "effect": {
+        "heroRegen": 0.1,
+        "heroGuard": 0.03
+      }
+    },
+    "Kupferring · Selten": {
+      "effect": {
+        "heroRegen": 0.2,
+        "heroGuard": 0.04
+      }
+    },
+    "Bernsteinring": {
+      "effect": {
+        "heroRegen": 0.05,
+        "heroGuard": 0.02
+      }
+    },
+    "Bernsteinring · Ungewöhnlich": {
+      "effect": {
+        "heroRegen": 0.1,
+        "heroGuard": 0.03
+      }
+    },
+    "Bernsteinring · Selten": {
+      "effect": {
+        "heroRegen": 0.2,
+        "heroGuard": 0.04
+      }
+    },
+    "Jagdschwert": {
+      "effect": {},
+      "weapon": {
+        "d": 40,
+        "r": 1
+      }
+    },
+    "Jagdschwert · Ungewöhnlich": {
+      "effect": {},
+      "weapon": {
+        "d": 50,
+        "r": 1
+      }
+    },
+    "Jagdschwert · Selten": {
+      "effect": {},
+      "weapon": {
+        "d": 60,
+        "r": 1
+      }
+    },
+    "Laubklinge": {
+      "effect": {},
+      "weapon": {
+        "d": 40,
+        "r": 1
+      }
+    },
+    "Laubklinge · Ungewöhnlich": {
+      "effect": {},
+      "weapon": {
+        "d": 50,
+        "r": 1
+      }
+    },
+    "Laubklinge · Selten": {
+      "effect": {},
+      "weapon": {
+        "d": 60,
+        "r": 1
+      }
+    },
+    "Langbogen": {
+      "effect": {},
+      "weapon": {
+        "d": 35,
+        "r": 2
+      }
+    },
+    "Langbogen · Ungewöhnlich": {
+      "effect": {},
+      "weapon": {
+        "d": 45,
+        "r": 2
+      }
+    },
+    "Langbogen · Selten": {
+      "effect": {},
+      "weapon": {
+        "d": 55,
+        "r": 2
+      }
+    },
+    "Eibenbogen": {
+      "effect": {
+        "heroEvade": 0.03
+      },
+      "weapon": {
+        "d": 35,
+        "r": 2
+      }
+    },
+    "Eibenbogen · Ungewöhnlich": {
+      "effect": {
+        "heroEvade": 0.05
+      },
+      "weapon": {
+        "d": 45,
+        "r": 2
+      }
+    },
+    "Eibenbogen · Selten": {
+      "effect": {
+        "heroEvade": 0.08
+      },
+      "weapon": {
+        "d": 55,
+        "r": 2
+      }
+    },
+    "Schwert und Rundschild": {
+      "effect": {
+        "heroGuard": 0.08
+      },
+      "weapon": {
+        "d": 30,
+        "r": 1
+      }
+    },
+    "Schwert und Rundschild · Ungewöhnlich": {
+      "effect": {
+        "heroGuard": 0.14
+      },
+      "weapon": {
+        "d": 38,
+        "r": 1
+      }
+    },
+    "Schwert und Rundschild · Selten": {
+      "effect": {
+        "heroGuard": 0.2
+      },
+      "weapon": {
+        "d": 48,
+        "r": 1
+      }
+    },
+    "Klinge und Holzschild": {
+      "effect": {
+        "heroGuard": 0.08
+      },
+      "weapon": {
+        "d": 30,
+        "r": 1
+      }
+    },
+    "Klinge und Holzschild · Ungewöhnlich": {
+      "effect": {
+        "heroGuard": 0.14
+      },
+      "weapon": {
+        "d": 38,
+        "r": 1
+      }
+    },
+    "Klinge und Holzschild · Selten": {
+      "effect": {
+        "heroGuard": 0.2
+      },
+      "weapon": {
+        "d": 48,
+        "r": 1
+      }
+    },
+    "Eisenspeer": {
+      "effect": {},
+      "weapon": {
+        "d": 38,
+        "r": 1
+      }
+    },
+    "Eisenspeer · Ungewöhnlich": {
+      "effect": {},
+      "weapon": {
+        "d": 48,
+        "r": 1
+      }
+    },
+    "Eisenspeer · Selten": {
+      "effect": {},
+      "weapon": {
+        "d": 58,
+        "r": 1
+      }
+    },
+    "Eschenlanze": {
+      "effect": {},
+      "weapon": {
+        "d": 38,
+        "r": 1
+      }
+    },
+    "Eschenlanze · Ungewöhnlich": {
+      "effect": {},
+      "weapon": {
+        "d": 48,
+        "r": 1
+      }
+    },
+    "Eschenlanze · Selten": {
+      "effect": {},
+      "weapon": {
+        "d": 58,
+        "r": 1
+      }
+    },
+    "Runenstab": {
+      "effect": {},
+      "weapon": {
+        "d": 32,
+        "r": 2
+      }
+    },
+    "Runenstab · Ungewöhnlich": {
+      "effect": {},
+      "weapon": {
+        "d": 42,
+        "r": 2
+      }
+    },
+    "Runenstab · Selten": {
+      "effect": {},
+      "weapon": {
+        "d": 52,
+        "r": 2
+      }
+    },
+    "Sternenast": {
+      "effect": {
+        "heroEvade": 0.03
+      },
+      "weapon": {
+        "d": 32,
+        "r": 2
+      }
+    },
+    "Sternenast · Ungewöhnlich": {
+      "effect": {
+        "heroEvade": 0.05
+      },
+      "weapon": {
+        "d": 42,
+        "r": 2
+      }
+    },
+    "Sternenast · Selten": {
+      "effect": {
+        "heroEvade": 0.08
+      },
+      "weapon": {
+        "d": 52,
+        "r": 2
+      }
+    }
+  },
+  "xp": {
+    "units": {
+      "gardist": 40,
+      "worker": 5,
+      "bow": 20,
+      "spear": 25,
+      "sword": 25,
+      "shield": 30,
+      "heal": 35,
+      "horse": 40,
+      "crossbow": 35,
+      "longsword": 45,
+      "heavyhorse": 60,
+      "elf": 25,
+      "merc": 35,
+      "wolf": 20,
+      "goblin": 25,
+      "ogre": 50,
+      "warden": 70,
+      "dragon": 120,
+      "bear": 95
+    },
+    "heroBase": 100,
+    "heroPerLevel": 20,
+    "levelBase": 60,
+    "levelStep": 30,
+    "levelHP": 12
+  },
+  "heroes": {
+    "shadow": {
+      "activeCooldown": 4,
+      "ultimateCooldown": 6
+    },
+    "paladin": {
+      "activeCooldown": 3,
+      "ultimateCooldown": 6
+    },
+    "healer": {
+      "activeCooldown": 3,
+      "ultimateCooldown": 7
+    },
+    "ranger": {
+      "activeCooldown": 4,
+      "ultimateCooldown": 5
+    },
+    "beastmaster": {
+      "activeCooldown": 3,
+      "ultimateCooldown": 6
+    },
+    "druid": {
+      "activeCooldown": 6,
+      "ultimateCooldown": 6
+    }
+  },
+  "tame": {
+    "wolf": 1,
+    "bear": 3,
+    "dragon": 6
+  }
+}
