@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "status": "not-released",
-  "release": null,
-  "balance": null,
-  "ai": null
+  "appVersion": "0.7.9",
+  "balance": {
+    "revision": 1,
+    "path": "balance-1.json",
+    "sha256": "c015fa98e5c93e2c7a9233292a0c0167f74760f8cd876f8f5718e930fbab57d8"
+  },
+  "ai": {
+    "revision": 1,
+    "path": "ai-1.json",
+    "sha256": "6a5e31d70501c7710dcae6fc5a60dfaf96e39d4ab82dd99fe962f35fe898115d"
+  }
 }
