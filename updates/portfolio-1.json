@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "weights": {
+    "standard": 25,
+    "defense": 25,
+    "controlled": 25,
+    "flexible": 25
+  },
+  "defense": {
+    "recency": 1,
+    "threatRadius": 3,
+    "maxDistance": 5,
+    "minPowerRatio": 0.75,
+    "maxLossRatio": 1.35,
+    "interceptRadius": 2,
+    "priorities": {
+      "hq": 100,
+      "wall": 80,
+      "tower": 75,
+      "mine": 60,
+      "mill": 50
+    }
+  },
+  "counter": {
+    "recency": 2,
+    "minDamage": 12,
+    "minDamageFraction": 0.15,
+    "maxDistance": 5,
+    "maxHomeDistance": 9,
+    "maxDanger": 15,
+    "reserveRadius": 4,
+    "reserveUnits": 3,
+    "reserveBeyondSite": 4,
+    "controlled": {
+      "minPowerRatio": 1.2,
+      "minHealthFraction": 0.5,
+      "minDamageLossRatio": 1.65,
+      "maxOwnKills": 0
+    },
+    "flexible": {
+      "minPowerRatio": 1.05,
+      "minHealthFraction": 0.45,
+      "minDamageLossRatio": 1.35,
+      "maxOwnKills": 1,
+      "heroTargetBonus": 15
+    },
+    "economic": {
+      "enabled": true,
+      "minUnits": 4,
+      "maxTargetDistance": 5,
+      "threatRadius": 3
+    }
+  }
+}
