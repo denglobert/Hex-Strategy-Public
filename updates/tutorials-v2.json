@@ -1,0 +1,911 @@
+{
+  "schema": 2,
+  "revision": 1,
+  "maps": {
+    "human": [
+      "##############",
+      "#............#",
+      "#............#",
+      "#............#",
+      "#..GFF.......#",
+      "#...F.FF.....#",
+      "#.....F......#",
+      "#......F.....#",
+      "#............#",
+      "#............#",
+      "#............#",
+      "#............#",
+      "#............#",
+      "##############"
+    ],
+    "elf": [
+      "##############",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#FFFFFFFFF...#",
+      "#............#",
+      "#............#",
+      "##############"
+    ]
+  },
+  "campaigns": {
+    "human": [
+      {
+        "title": "Befehle auf dem Schlachtfeld",
+        "story": "Jede Armee erhält zu Rundenbeginn Bewegungspunkte (BP) und eine Kampfaktion. Das sind zwei getrennte Vorräte.",
+        "hint": "Wähle die Schwertkämpfer: 2 × 3 BP = 6 gemeinsame BP. Ein Feld Wiese kostet 2 BP für beide. Bewege sie zweimal je ein Feld. Danach Stellung wählen: Die Kampfaktion ist verbraucht, auch mit übrigen BP endet Bewegung. Runde beenden: 1 s halten.",
+        "goals": [
+          {
+            "kind": "event",
+            "label": "Armee zweimal bewegen",
+            "event": "tutorial-move",
+            "count": 2
+          },
+          {
+            "kind": "event",
+            "label": "In Stellung gehen",
+            "event": "tutorial-fortify",
+            "count": 1
+          },
+          {
+            "kind": "event",
+            "label": "Runde beenden und BP/Kampfaktion erneuern",
+            "event": "tutorial-renew",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "sword",
+              "sword"
+            ],
+            "x": 3,
+            "y": 8,
+            "team": 0
+          }
+        ],
+        "gold": 200,
+        "wood": 200
+      },
+      {
+        "title": "Die erste Siedlung",
+        "story": "Der König schickt dich ins Grenzland. Sichere zuerst die Versorgung.",
+        "hint": "Wähle die Arbeiter → Bauen → Wirtschaft. Goldmine auf Gold (3,4); Sägewerk auf einem freien Feld neben mehreren Wäldern. Bauen verbraucht gemeinsame BP, keine Kampfaktion. Baustellen werden in den nächsten Runden automatisch fortgesetzt.",
+        "goals": [
+          {
+            "kind": "building",
+            "type": "mine",
+            "count": 1
+          },
+          {
+            "kind": "building",
+            "type": "mill",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "worker",
+              "worker",
+              "worker",
+              "worker"
+            ],
+            "x": 3,
+            "y": 5,
+            "team": 0
+          },
+          {
+            "units": [
+              "worker",
+              "worker",
+              "worker",
+              "worker"
+            ],
+            "x": 3,
+            "y": 6,
+            "team": 0
+          }
+        ],
+        "gold": 600,
+        "wood": 600
+      },
+      {
+        "title": "Verstärkung für die Grenze",
+        "story": "Die Kundschafter melden Bewegung im Wald. Stelle eine Fernkampftruppe auf.",
+        "hint": "Wähle das Schützenhaus. Produktion einschalten oder manuell rekrutieren. Sammelpunkt auf eine eigene Armee oder ein freies Feld setzen. Runde beenden, damit der Bogenschütze fertig wird.",
+        "goals": [
+          {
+            "kind": "rally",
+            "type": "rangehouse"
+          },
+          {
+            "kind": "unit",
+            "type": "bow",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          },
+          {
+            "type": "rangehouse",
+            "x": 4,
+            "y": 7,
+            "team": 0
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "worker",
+              "worker",
+              "worker"
+            ],
+            "x": 3,
+            "y": 7,
+            "team": 0
+          }
+        ],
+        "gold": 400,
+        "wood": 400
+      },
+      {
+        "title": "Die Handelsstraße",
+        "story": "Deine Truppen sollen rasch und kostengünstig die Front erreichen.",
+        "hint": "Wähle die Kaserne → Straße zur Burg. Jedes neu benötigte Straßenfeld kostet 10 Gold und 10 Holz. Die Verbindung senkt Rekrutierungskosten um 30 %; Straße kostet beim Gehen 0,5 BP je Einheit statt 1 auf Wiese; Wald/Hügel kosten 2.",
+        "goals": [
+          {
+            "kind": "road",
+            "label": "Kaserne mit der Burg verbinden",
+            "type": "barr"
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          },
+          {
+            "type": "barr",
+            "x": 5,
+            "y": 7,
+            "team": 0
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "worker",
+              "worker"
+            ],
+            "x": 3,
+            "y": 7,
+            "team": 0
+          }
+        ],
+        "gold": 600,
+        "wood": 600
+      },
+      {
+        "title": "Der Grenzwall",
+        "story": "Befestige einen Vorposten, bevor die Elfen angreifen.",
+        "hint": "Baue eine Mauer und einen Turm. Wähle die Bogenschützen und bewege sie auf den fertigen Turm (Garnison). Türme schützen die Umgebung; eine Mauer sperrt den Gegner aus.",
+        "goals": [
+          {
+            "kind": "building",
+            "type": "wall",
+            "count": 1
+          },
+          {
+            "kind": "building",
+            "type": "tower",
+            "count": 1
+          },
+          {
+            "kind": "garrison"
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "worker",
+              "worker",
+              "worker",
+              "worker",
+              "worker",
+              "worker"
+            ],
+            "x": 5,
+            "y": 8,
+            "team": 0
+          },
+          {
+            "units": [
+              "bow",
+              "bow",
+              "bow"
+            ],
+            "x": 4,
+            "y": 9,
+            "team": 0
+          }
+        ],
+        "gold": 1000,
+        "wood": 1000
+      },
+      {
+        "title": "Licht im Wald",
+        "story": "Die Elfen nutzen den Wald als Deckung. Ohne freie Sicht kann eine Armee in einen Hinterhalt geraten.",
+        "hint": "Wähle die Arbeiter. Nutze Roden auf angrenzenden Waldfeldern. Jede Rodung kostet 2 Arbeits-BP und entfernt den Wald. Lass die Wälder neben deinen Sägewerken stehen.",
+        "goals": [
+          {
+            "kind": "event",
+            "event": "clearForest",
+            "count": 2
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "worker",
+              "worker",
+              "worker",
+              "worker"
+            ],
+            "x": 5,
+            "y": 5,
+            "team": 0
+          }
+        ],
+        "gold": 100,
+        "wood": 100
+      },
+      {
+        "title": "Jagd auf den Grenzwolf",
+        "story": "Ein Wolf bewacht eine Truhe mit einem seltenen Jagdschwert. Die Heldenarmee erhält XP und Gold für den Sieg. XP-Balken und Level siehst du im Heldenmenü.",
+        "hint": "Wähle die Heldenarmee und Angriff auf den Wolf. Wenn nötig, die Runde beenden und erneut angreifen. Nach dem Sieg die Truhe mit dem Helden einsammeln. Im Heldenmenü → Ausrüstung → Inventar das Jagdschwert antippen und gegen die bisherige Waffe tauschen.",
+        "goals": [
+          {
+            "kind": "monster",
+            "label": "Wolf besiegen"
+          },
+          {
+            "kind": "loot",
+            "label": "Truhe mit dem Helden einsammeln",
+            "item": "Jagdschwert · Selten"
+          },
+          {
+            "kind": "equip",
+            "label": "Jagdschwert · Selten manuell ausrüsten",
+            "item": "Jagdschwert · Selten"
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "hero",
+              "sword",
+              "sword",
+              "sword",
+              "shield"
+            ],
+            "x": 4,
+            "y": 8,
+            "team": 0,
+            "hero": "paladin",
+            "level": 1
+          },
+          {
+            "units": [
+              "wolf"
+            ],
+            "x": 5,
+            "y": 8,
+            "team": -1
+          }
+        ],
+        "gold": 600,
+        "wood": 600,
+        "chests": [
+          {
+            "x": 5,
+            "y": 8,
+            "item": "Jagdschwert · Selten"
+          }
+        ]
+      },
+      {
+        "title": "Der Veteran",
+        "story": "Dein Paladin hat Level 3 erreicht. Seine Fähigkeiten beeinflussen den Kampf deiner gesamten Armee.",
+        "hint": "Öffne Held, lerne zuerst einen oberen passiven Knoten und dann Schutzwall. Aktiviere Schutzwall über den Schnellzugriff am oberen Rand oder im Heldenmenü. Ausrüstung kannst du jederzeit wechseln.",
+        "goals": [
+          {
+            "kind": "skill"
+          },
+          {
+            "kind": "event",
+            "event": "tutorial-ability",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "hero",
+              "sword",
+              "shield"
+            ],
+            "x": 4,
+            "y": 7,
+            "team": 0,
+            "hero": "paladin",
+            "level": 3
+          }
+        ],
+        "gold": 200,
+        "wood": 200
+      },
+      {
+        "title": "Eine stärkere Burg",
+        "story": "Mit höheren Burgstufen werden weitere Gebäude und Ausbaustufen freigeschaltet.",
+        "hint": "Wähle die Burg → Ausbauen. Der Aufstieg auf Stufe II benötigt 2 Runden und blockiert solange die automatische Arbeiterproduktion. Danach Kaserne auswählen → Ausbauen. Ausbaustufe II senkt die Kosten der dort produzierten Einheiten.",
+        "goals": [
+          {
+            "kind": "tier",
+            "label": "Burg auf Stufe II ausbauen",
+            "count": 2
+          },
+          {
+            "kind": "production-level",
+            "label": "Kaserne auf Stufe II ausbauen",
+            "type": "barr",
+            "count": 2
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          },
+          {
+            "type": "barr",
+            "x": 4,
+            "y": 7,
+            "team": 0
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "worker",
+              "worker"
+            ],
+            "x": 3,
+            "y": 7,
+            "team": 0
+          }
+        ],
+        "gold": 1000,
+        "wood": 1000
+      },
+      {
+        "title": "Stahl für das Königreich",
+        "story": "Ein langes Spiel gewinnt derjenige, der seine Wirtschaft in Kampfkraft umsetzt.",
+        "hint": "Wähle die Schmiede. Erforsche eine verfügbare Technologie und beende eine Runde. Forschung verbessert bestehende und zukünftige Einheiten.",
+        "goals": [
+          {
+            "kind": "research"
+          }
+        ],
+        "buildings": [
+          {
+            "type": "hq",
+            "x": 2,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 11,
+            "y": 10,
+            "team": 1
+          },
+          {
+            "type": "smith",
+            "x": 3,
+            "y": 7,
+            "team": 0
+          },
+          {
+            "type": "barr",
+            "x": 3,
+            "y": 8,
+            "team": 0
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "sword",
+              "sword",
+              "sword"
+            ],
+            "x": 4,
+            "y": 8,
+            "team": 0
+          }
+        ],
+        "gold": 1000,
+        "wood": 1000,
+        "tier": 2
+      }
+    ],
+    "elf": [
+      {
+        "title": "Das Erwachen des Waldes",
+        "story": "Die Ältesten senden dich aus, um den lebenden Wald zu erweitern.",
+        "hint": "Wähle die Waldhüter und pflanze einen Mutterbaum auf einem benachbarten Waldfeld. Er muss mindestens vier Felder von anderen Mutterbäumen entfernt sein.",
+        "goals": [
+          {
+            "kind": "building",
+            "type": "mother",
+            "count": 2
+          }
+        ],
+        "buildings": [
+          {
+            "type": "mother",
+            "x": 2,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "hq",
+            "x": 11,
+            "y": 11,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf"
+            ],
+            "x": 6,
+            "y": 5,
+            "team": 0
+          }
+        ]
+      },
+      {
+        "title": "Das Opfer",
+        "story": "Wo die Wiese den Wald trennt, können die Waldhüter neues Leben schaffen.",
+        "hint": "Wähle die sechs Waldhüter, nutze Waldopfer und wähle eine angrenzende Wiese. Alle sechs werden geopfert. Warte zwei Runden, bis Wald entsteht.",
+        "goals": [
+          {
+            "kind": "event",
+            "event": "forest-sacrifice-complete",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "mother",
+            "x": 2,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "hq",
+            "x": 11,
+            "y": 11,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf"
+            ],
+            "x": 9,
+            "y": 6,
+            "team": 0
+          }
+        ]
+      },
+      {
+        "title": "Die Dornenjäger",
+        "story": "Ein Pfeil aus dem Unterholz ist schwer zu beantworten.",
+        "hint": "Wähle die Waldhüter im Wald und nutze Dornenjäger: zwei Waldhüter werden zu einem Fernkämpfer. Ab der nächsten Runde ist er einsatzbereit.",
+        "goals": [
+          {
+            "kind": "unit",
+            "type": "thorn",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "mother",
+            "x": 2,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "hq",
+            "x": 11,
+            "y": 11,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "elf",
+              "elf",
+              "elf",
+              "elf"
+            ],
+            "x": 5,
+            "y": 5,
+            "team": 0
+          }
+        ]
+      },
+      {
+        "title": "Aus dem Schatten",
+        "story": "Eine menschliche Patrouille ist zu weit in den Wald vorgedrungen.",
+        "hint": "Greife mit den Dornenjägern oder Waldhütern an. Danach nutze Waldrückzug und wähle ein freies, sicheres Waldfeld weiter weg vom Ziel. Spare dafür Bewegungspunkte.",
+        "goals": [
+          {
+            "kind": "event",
+            "event": "wood-retreat",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "mother",
+            "x": 2,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "hq",
+            "x": 11,
+            "y": 11,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "thorn",
+              "thorn",
+              "thorn",
+              "thorn",
+              "elf",
+              "elf"
+            ],
+            "x": 6,
+            "y": 6,
+            "team": 0
+          },
+          {
+            "units": [
+              "sword",
+              "sword",
+              "sword",
+              "sword",
+              "sword"
+            ],
+            "x": 7,
+            "y": 6,
+            "team": 1
+          }
+        ],
+        "enemy": "hold"
+      },
+      {
+        "title": "Der Ruf der Bestie",
+        "story": "Dein Bestienmeister hat Level 3 erreicht. Eine Waldspinne lauert vor dir.",
+        "hint": "Wähle die Heldenarmee, öffne Zähmen bei der Spinne. Ein Versuch kostet Lebenspunkte; falls er scheitert, kannst du das Kapitel neu starten.",
+        "goals": [
+          {
+            "kind": "unit",
+            "type": "spider",
+            "count": 1
+          },
+          {
+            "kind": "event",
+            "event": "spider-web",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "mother",
+            "x": 2,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "hq",
+            "x": 11,
+            "y": 11,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "hero",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf"
+            ],
+            "x": 6,
+            "y": 6,
+            "team": 0,
+            "hero": "beastmaster",
+            "level": 3
+          },
+          {
+            "units": [
+              "spider"
+            ],
+            "x": 7,
+            "y": 6,
+            "team": -1
+          }
+        ],
+        "wave": {
+          "units": [
+            "sword",
+            "sword",
+            "sword",
+            "sword",
+            "sword",
+            "sword"
+          ],
+          "x": 8,
+          "y": 6,
+          "team": 1
+        },
+        "waveText": "Die Spinne ist gezähmt! Eine Menschenarmee rückt an. Beende die Runde, damit die Spinne kämpfen kann. Greife die Soldaten mit der Spinne an: ihr Netz verlangsamt die Armee in der folgenden Runde."
+      },
+      {
+        "title": "Der lebende Wächter",
+        "story": "Der Wald wird zur Festung. Yggdrasil heilt die Truppen in seiner Umgebung.",
+        "hint": "Wähle einen der drei Mutterbäume und starte den Ausbau. Du brauchst mindestens 20 verbundene Waldfelder und 8 Waldhüter auf oder neben dem Baum. Warte vier Runden.",
+        "goals": [
+          {
+            "kind": "ygg"
+          }
+        ],
+        "buildings": [
+          {
+            "type": "mother",
+            "x": 2,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "hq",
+            "x": 11,
+            "y": 11,
+            "team": 1
+          },
+          {
+            "type": "mother",
+            "x": 6,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "mother",
+            "x": 6,
+            "y": 8,
+            "team": 0
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf",
+              "elf"
+            ],
+            "x": 6,
+            "y": 4,
+            "team": 0
+          }
+        ]
+      },
+      {
+        "title": "Der Held des Hains",
+        "story": "Dein Druide hat Level 3 erreicht. Bestimme, wie er seine Armee stärkt.",
+        "hint": "Öffne Held, lerne einen oberen passiven Knoten und dann die erste aktive Fähigkeit des Druiden. Bewege den Druiden ein Feld im Wald, dann aktiviere die Fähigkeit über den Schnellzugriff. Passive Fähigkeiten wirken automatisch; aktive Fähigkeiten haben eine Abklingzeit.",
+        "goals": [
+          {
+            "kind": "skill"
+          },
+          {
+            "kind": "event",
+            "event": "tutorial-ability",
+            "count": 1
+          }
+        ],
+        "buildings": [
+          {
+            "type": "mother",
+            "x": 2,
+            "y": 3,
+            "team": 0
+          },
+          {
+            "type": "hq",
+            "x": 11,
+            "y": 11,
+            "team": 1
+          }
+        ],
+        "groups": [
+          {
+            "units": [
+              "hero",
+              "elf",
+              "elf",
+              "elf",
+              "elf"
+            ],
+            "x": 5,
+            "y": 5,
+            "team": 0,
+            "hero": "druid",
+            "level": 3
+          }
+        ]
+      }
+    ]
+  }
+}
